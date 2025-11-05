@@ -1,0 +1,4 @@
+id,username,password,first_name,last_name,officer_number,role,email
+a7949e1f-706b-4cb6-b25e-f6eb18427db3,Mbrown@averoadvisors.com,$2b$10$RgSVm6WrAncUTAjlIlObj.PrJQZMerhQwlXMqqlw1tmyqVzciktwC,Mike,Brown,000005,chief,Mbrown@averoadvisors.com
+admin-1,manish@averoadvisors.com,$2b$10$ikdzBlB0Wzg8yq4St0DrFuK4.c7VqAD6y.9xOD83dBJdB17hktxN.,Manish,k,000001,chief,manish@averoadvisors.com
+admin-2,dkarthik@averoadvisors.com,$2b$10$p5Hrb5giBkD0ETcFbSA84u8jRvT.NJQYh2tkc54AtLMJAReQImtHq,Dunga,Karthik,000002,chief,dkarthik@averoadvisors.com
